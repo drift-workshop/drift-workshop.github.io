@@ -14,6 +14,26 @@ $color-border: $logo-red;
 
 @import "theme-red.scss";
 
+/* Atkinson Hyperlegible Next (self-hosted in assets/fonts) */
+@each $name, $weight in ("ExtraLight": 200, "Light": 300, "Regular": 400, "Medium": 500, "SemiBold": 600, "Bold": 700, "ExtraBold": 800) {
+  @font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    src: url("fonts/AtkinsonHyperlegibleNext-#{$name}.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    src: url("fonts/AtkinsonHyperlegibleNext-#{$name}Italic.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: italic;
+    font-display: swap;
+  }
+}
+
+body { font-family: "Atkinson Hyperlegible Next", "Helvetica Neue", Arial, sans-serif; }
+
 /* Share buttons in the footer */
 .share { display: flex; align-items: center; gap: 10px; }
 .share-label { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: $logo-red-dark; margin-right: 4px; }
