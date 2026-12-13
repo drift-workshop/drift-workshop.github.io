@@ -67,7 +67,7 @@ By bringing together researchers in continual learning, evaluation, alignment an
 
 *More invited speakers t.b.a.*
 
-## Tenative schedule {#schedule}
+## Tentative schedule {#schedule}
 
 * 08:00 Opening (workshop organizers)
 * 08:15 Invited Talk 1 + QA
