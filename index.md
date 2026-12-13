@@ -49,7 +49,7 @@ By bringing together researchers in continual learning, evaluation, alignment an
 - Submission deadline: March 15, 2027
 - Notification: April 12, 2027
 - Camera-ready: April 26, 2027
-- Workshop date: May 28, 2027
+- Workshop date: May 28, 2027 (morning session)
 
 ## Call for papers {#cfp}
 
