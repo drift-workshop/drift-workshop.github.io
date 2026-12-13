@@ -65,10 +65,11 @@ By bringing together researchers in continual learning, evaluation, alignment an
 * Andrea Blasi Nunez, Doctoral Researcher, University of Southern Denmark
 * Gianluca Barmina, Doctoral Researcher, University of Southern Denmark
 * Danial Namazifard, Doctoral Researcher, University of Southern Denmark
+* Stine Lyngsø Beltoft, Doctoral Researcher, University of Southern Denmark
 
 ## References
 
-Beltoft, S. L., Vistrup, J., Schneider-Kamp, P., & Poech, L. G. (2026). Living constitutions: Participatory alignment for sovereign foundation models. arXiv preprint arXiv:2611.13402.
+Beltoft, S. L., Vistrup, J., Schneider-Kamp, P., & Poech, L. G. (2026). Living constitutions: Participatory alignment for sovereign foundation models. arXiv preprint arXiv:2611.13402, to appear in IASEAI'27.
 
 Biderman, S., Khan, M.A., Mireshghallah, N., Arnett, C., Barez, F. and Saphra, N., 2026. Position: Don't Just" Fix it in Post": A Science of AI Must Study Training Dynamics. ICML 2026.
 
@@ -80,7 +81,7 @@ Minder, J., Dumas, C., Slocum, S., Casademunt, H., Holmes, C., West, R., & Nanda
 
 Stengel-Eskin, E., Sander, N., Bonetti, C., Boguraev, S., Bowler, J., Sirin, H., & Kirby, S. (2026). GlossoGen: Emergent Language in Complex Multi-Agent LLM Interactions. arXiv preprint arXiv:2609.01491.
 
-Tonini, F., Torrielli, F., Lautrup, A. D., Schneider-Kamp, P., Çelikok, M. M., & Poech, L. G. (2026). The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment. AI Transparency Conference.
+Tonini, F., Torrielli, F., Lautrup, A. D., Schneider-Kamp, P., Çelikok, M. M., & Poech, L. G. (2026). The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment. AI Transparency Journal. 1, 1 (Oct. 2026), 143-153.
 
 Yang, Y., Zhou, J., Ding, X., Huai, T., Liu, S., Chen, Q., … & He, L. (2025). Recent advances of foundation language models-based continual learning: A survey. ACM Computing Surveys, 57(5), 1-38.
 
