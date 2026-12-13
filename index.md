@@ -12,6 +12,8 @@ overview:
     url: "#cfp"
   - title: Invited speakers
     url: "#speakers"
+  - title: Schedule 
+    url: "#schedule"
   - title: Organisers
     url: "#organisers"
 ---
@@ -64,6 +66,16 @@ By bringing together researchers in continual learning, evaluation, alignment an
 </div>
 
 *More invited speakers t.b.a.*
+
+## Tenative schedule {#schedule}
+
+* 08:00 Opening (workshop organizers)
+* 08:15 Invited Talk 1 + QA
+* 09:00 Invited Talk 2 + QA
+* 09:45 break
+* 10:00 Poster Session
+* 11:00 Invited Talk 3 + QA
+* 11:45 Closing (workshop organizers)
 
 ## Organisers {#organisers}
 
