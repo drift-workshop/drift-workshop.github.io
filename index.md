@@ -43,6 +43,7 @@ Topics of interest include, but are not limited to:
 * Adaptive testing and living benchmarks
 * Monitoring under language drift and distribution shift, e.g., Stengel-Eskin et al. (2026), Tonini et al. (2026)
 * Iterative and continual alignment, e.g., Beltoft et al. (2026)
+* Reinforcement learning with verifiable rewards (RLVR) under non-stationary rewards, e.g., evolving verifiers, shifting task distributions or reward drift
 * Developmental interpretability, e.g., see position Biderman et al. (2026)
 * Model diffing across fine-tuning, merging and updates, e.g., Minder et al. (2026)
 * Continual learning, forgetting and memory in language models, e.g., survey: Yang et al. (2025)
