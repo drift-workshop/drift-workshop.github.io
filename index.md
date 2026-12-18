@@ -4,10 +4,10 @@ title: DRIFT
 subtitle: Language Models in Nonstationary Environments
 logo: /assets/images/drift-logo.svg
 overview:
-  - title: About
-    url: "#workshop-description"
   - title: Important Dates
     url: "#dates"
+  - title: About
+    url: "#workshop-description"
   - title: Call for papers
     url: "#cfp"
   - title: Invited speakers
@@ -19,6 +19,13 @@ overview:
 ---
 
 The first DRIFT workshop on Language Models in Nonstationary Environments will be held at the [26th NoDaLiDa Conference](https://eventsignup.ku.dk/nodalida-27) in Copenhagen. The workshop will take place in the morning session on Friday, May 28, 2027.
+
+## Important dates {#dates}
+
+- Submission deadline: March 15, 2027
+- Notification: April 12, 2027
+- Camera-ready: April 26, 2027
+- Workshop date: May 28, 2027 (morning session)
 
 ## Workshop description {#workshop-description}
 
@@ -44,16 +51,10 @@ Topics of interest include, but are not limited to:
 
 By bringing together researchers in continual learning, evaluation, alignment and language change, we aim to develop shared methods for language models that are continuously updated and need to accommodate challenging, non-stationary environments.
 
-## Important dates {#dates}
-
-- Submission deadline: March 15, 2027
-- Notification: April 12, 2027
-- Camera-ready: April 26, 2027
-- Workshop date: May 28, 2027 (morning session)
-
 ## Call for papers {#cfp}
 
-*to be announced*
+We invite submissions of long papers (up to 8 pages) presenting original research, and short papers (up to 4 pages), which may be position papers, work in progress, or negative results. All submissions should fit the theme of the workshop as laid out in the [workshop description](#workshop-description). Papers should be written in English, formatted according to the [ACL style guidelines](https://2027.aclweb.org/formatting/), and submitted via [OpenReview](https://openreview.net/group?id=NoDaLiDa/2027/Workshop/DRIFT). 
+Accepted papers will be published in the ACL anthology and NEALT Proceedings series.
 
 ## Invited speakers {#speakers}
 
