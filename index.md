@@ -54,7 +54,7 @@ By bringing together researchers in continual learning, evaluation, alignment an
 
 ## Call for papers {#cfp}
 
-We invite submissions of long papers (up to 8 pages) presenting original research, and short papers (up to 4 pages), which may be position papers, work in progress, or negative results. All submissions should fit the theme of the workshop as laid out in the [workshop description](#workshop-description). Papers should be written in English, formatted according to the [ACL style guidelines](https://2027.aclweb.org/formatting/), and submitted via [OpenReview](https://openreview.net/group?id=NoDaLiDa/2027/Workshop/DRIFT). 
+We invite submissions of long papers (up to 8 pages) presenting original research, and short papers (up to 4 pages), which may be position papers, work in progress, or negative results. References, a Limitations section, an Ethical Considerations section, and appendices do not count toward the page limit. All submissions should fit the theme of the workshop as laid out in the [workshop description](#workshop-description). Papers should be written in English, formatted according to the [ACL style guidelines](https://2027.aclweb.org/formatting/), and submitted via [OpenReview](https://openreview.net/group?id=NoDaLiDa/2027/Workshop/DRIFT). 
 Accepted papers will be published in the ACL anthology and NEALT Proceedings series.
 
 ## Invited speakers {#speakers}
