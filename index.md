@@ -22,9 +22,9 @@ The first DRIFT workshop on Language Models in Nonstationary Environments will b
 
 ## Important dates {#dates}
 
-- Submission deadline: March 15, 2027
-- Notification: April 12, 2027
-- Camera-ready: April 26, 2027
+- Submission deadline: March 15, 2027 (Anywhere on Earth, AoE)
+- Notification: April 12, 2027 (AoE)
+- Camera-ready: April 26, 2027 (AoE)
 - Workshop date: May 28, 2027 (morning session)
 
 ## Workshop description {#workshop-description}
